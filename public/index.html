@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Alertas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Estado del Rio</h1>
+
+      <section id="alert-card" class="alert-card normal" aria-live="polite">
+        <p class="label">Estado actual</p>
+        <p id="estado" class="estado">NORMAL</p>
+        <p class="device-label">Dispositivo</p>
+        <p id="dispositivo" class="dispositivo">Sin reportes</p>
+        <p id="timestamp" class="timestamp">Sin timestamp</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
